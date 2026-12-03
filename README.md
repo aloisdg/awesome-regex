@@ -49,6 +49,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 
 ## Prototyping and Testing
 
+- [Cyrilex](https://myonlinetools.top/tools/cyrilex/) - Browser-local visual Regex tester, railroad diagram visualizer, and sample string generator.
 - [Debuggex](https://www.debuggex.com/) - Online visual Regex tester.
 - [ExtendsClass](https://extendsclass.com/regex-tester.html) - Online visual Regex tester.
 - [Nodexr](https://www.nodexr.net) - Online node-based Regex editor.
