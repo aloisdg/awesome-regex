@@ -51,6 +51,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 
 - [Debuggex](https://www.debuggex.com/) - Online visual Regex tester.
 - [ExtendsClass](https://extendsclass.com/regex-tester.html) - Online visual Regex tester.
+- [KivaroTools Regex Tester](https://kivarotools.com/developer/regex-tester) - Privacy-first browser-local ECMAScript regex tester with a 1,200 ms Web Worker ReDoS watchdog, 0–100 backtracking risk analyzer, JS/Python/Java/Go compatibility matrix & codegen, and zero-server URL hash sharing.
 - [Nodexr](https://www.nodexr.net) - Online node-based Regex editor.
 - [Regexr](http://regexr.com/) - Website for interactive Regex prototyping with syntax highlighting (by @gskinner).
 - [Regex101](https://regex101.com/) - Online Regex tester, debugger with highlighting.
