@@ -66,6 +66,7 @@ Sharing, suggestions and contributions are always welcome! Please take a look at
 - [Regex Storm](http://regexstorm.net/tester) - .NET Regex tester with highlighting and detailed results output.
 - [RegEx to Strings](https://www.wimpyprogrammer.com/regex-to-strings/) - JavaScript library and online tool to generate strings that a regular expression would match.
 - [RegexPal](http://www.regexpal.com) - JavaScript + PCRE online tester.
+- [RegexPilot](https://regexpilot.com) - Native macOS visual regex builder and debugger with 21 real language engines, unit tests, VS Code sync, and AI.
 - [RegexTester](http://www.regextester.com) - Regular Expression Tester with highlighting for Javascript and PCRE.
 - [Free Formatter](http://www.freeformatter.com/regex-tester.html) - Free online Regex tester.
 - [Regex Tester - Golang](https://regex-golang.appspot.com/assets/html/index.html) - A secure regular expression tester. built using Go
